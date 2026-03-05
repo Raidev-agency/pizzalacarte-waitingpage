@@ -56,7 +56,7 @@
       </div>
       <div class="badge">
         <span>✦</span>
-        <span class="badge__text">Commandez au <a href="tel:+33769413580"><h3>07.69.41.35.80</h3></a></span>
+        <span class="badge__text">Commandez au <a href="tel:+33769413580" class="phone-link">07.69.41.35.80</a></span>
         <span>✦</span>
       </div>
     </main>
@@ -269,6 +269,13 @@ body {
   font-weight: 400;
   letter-spacing: 0.22em;
   text-transform: uppercase;
+}
+
+.phone-link {
+  color: inherit;
+  text-decoration: none;
+  font-size: 1.1em;
+  font-weight: 700;
 }
 
 /* ── Responsive ───────────────────────────────────── */
