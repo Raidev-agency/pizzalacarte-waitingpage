@@ -44,7 +44,7 @@
         <p class="message__body">
           Votre pizzeria se dôte d'un nouveau site pour vous faire saliver devant notre carte.
           Des pizzas artisanales, des ingrédients frais sélectionnés avec soin,
-          et toujours vos pizzaoilas preférées pour vour servir !
+          et toujours vos pizzaoilas preférées pour vous servir !
         </p>
       </div>
 
@@ -52,6 +52,11 @@
       <div class="badge">
         <span>✦</span>
         <span class="badge__text">Presto &nbsp;·&nbsp; Bientôt &nbsp;·&nbsp; Coming Soon</span>
+        <span>✦</span>
+      </div>
+      <div class="badge">
+        <span>✦</span>
+        <span class="badge__text">Commandez au <a href="tel:+33769413580"><h3>07.69.41.35.80</h3></a></span>
         <span>✦</span>
       </div>
     </main>
